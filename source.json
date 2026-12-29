@@ -1,6 +1,16 @@
 {
   "owner": "peter-evans",
   "repo": "find-comment",
-  "version": "",
-  "url": "https://github.com/peter-evans/find-comment"
+  "version": "v4.0.1",
+  "commit_sha": "7bb51b3866e660a7eb06e08a0cf7d91463c82b67",
+  "url": "https://github.com/peter-evans/find-comment",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/peter-evans/find-comment/v4.0.1/sha256-0d902f5b5c310c1730aec5d6be9cd955d296a8a1590faee48e489aa834f8b64a.tar.gz",
+    "sha256": "0d902f5b5c310c1730aec5d6be9cd955d296a8a1590faee48e489aa834f8b64a",
+    "size_bytes": 306571
+  }
 }
